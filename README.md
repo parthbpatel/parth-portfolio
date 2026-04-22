@@ -1,16 +1,44 @@
-# React + Vite
+# Parth Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio site for Parth Patel, focused on backend engineering, AI-assisted product work, impact-driven case studies, and contact pathways for hiring or collaboration.
 
-Currently, two official plugins are available:
+## Links
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Live site: https://parth-portfolio-theta-teal.vercel.app/
+- GitHub repo: https://github.com/parthbpatel/parth-portfolio
+- LinkedIn: https://www.linkedin.com/in/parth-tech
+- Resume: https://drive.google.com/file/d/1nWh1smeYgxL4hgNmW4bA8kYgcR-Xx89F/view?usp=sharing
 
-## React Compiler
+## Highlights
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Hero section positioning Parth as an AI-assisted system builder and backend engineer
+- Case-study style project cards with problem, solution, and impact framing
+- Metrics and experience sections showing delivery scale across healthcare, IoT, legal, and SaaS work
+- Clear contact calls to action for recruiters, founders, and collaborators
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- Vite 8
+- Framer Motion
+- Tailwind CSS
+- ESLint
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+npm run dev
+```
+
+## Deployment
+
+This project is deployed on Vercel and connected to the GitHub repository for ongoing updates.
